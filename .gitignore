@@ -1,0 +1,16 @@
+.DS_Store
+build/
+DerivedData/
+dist/
+xcuserdata/
+*.xcuserstate
+*.app
+*.ipa
+*.xcarchive
+*.dSYM
+*.mobileprovision
+*.p12
+*.lshow
+Recordings/
+.env
+.env.*
